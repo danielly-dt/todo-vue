@@ -6,7 +6,7 @@
 
 
 <template>
-    <form @submit.prevent="props.cadastraTarefa"> <!--formulario para cadastrar tarefas-->
+    <form @submit.prevent="props.cadastraTarefa"> 
         <div class="row">
             <div class="col">
                 <input :value="props.tarefaTemp" @change="props.editaTarefaTemp" required
